@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web-profil:
+    build: .
+    container_name: web_profil_alya
+    ports:
+      - "8686:80"
+    restart: always
